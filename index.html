@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sky Runner Games</title>
+  <meta name="description" content="Explore our Android games, see gameplay screenshots and get support.">
+  <link rel="icon" href="games/sky-runner/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="games.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"></span><span id="studio"></span></a>
+      <a href="#games">Games</a>
+      <a href="#support">Support</a>
+      <a href="#privacy">Privacy</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <h1 class="sr">Android games</h1>
+    <div id="games"></div>
+    <noscript>Enable JavaScript to browse games. <a href="games/sky-runner/privacy.html">Sky Runner privacy policy</a></noscript>
+    <section id="support">
+      <div><h2>Game support</h2>
+      <p>Tell us which game you’re playing, your device model and what happened.</p></div>
+      <a class="contact" id="email"></a>
+    </section>
+    <section id="privacy"><h2>Privacy policies</h2><div id="policies"></div></section>
+  </main>
+  <footer class="wrap"><span id="copyright"></span><a href="#games">Back to top ↑</a></footer>
+  <dialog aria-label="Gameplay screenshot">
+    <button class="close" aria-label="Close screenshot">×</button>
+    <img alt="" id="large">
+  </dialog>
+</body>
+</html>
